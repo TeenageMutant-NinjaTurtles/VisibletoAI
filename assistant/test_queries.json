@@ -1,0 +1,86 @@
+[
+  {
+    "id": "Q01",
+    "category": "Skin type & finish",
+    "query": "I have oily acne-prone skin and need a long-wearing matte foundation that controls shine.",
+    "expected_ids": ["P01", "P03"],
+    "notes": "P01 is the top full-coverage matte waterproof option; P03 is mineral/oil-control."
+  },
+  {
+    "id": "Q02",
+    "category": "Skin type & hydration",
+    "query": "What foundation works best for dry, mature skin and gives a dewy glow without clinging to fine lines?",
+    "expected_ids": ["P02", "P05"],
+    "notes": "P02 directly targets dry/mature skin with hyaluronic acid and dewy finish."
+  },
+  {
+    "id": "Q03",
+    "category": "Sun protection",
+    "query": "I want an everyday tinted product with SPF 30 and sheer coverage for natural skin.",
+    "expected_ids": ["P04"],
+    "notes": "SPF 30 is explicit in P04; P05 (SPF 25) and P30 (SPF 20 lip balm) are related."
+  },
+  {
+    "id": "Q04",
+    "category": "Sensitive skin & redness",
+    "query": "Which fragrance-free, vegan product helps cover redness on sensitive skin?",
+    "expected_ids": ["P09", "P03"],
+    "notes": "P09 is a green color corrector; fragrance-free and vegan live in JSON-LD."
+  },
+  {
+    "id": "Q05",
+    "category": "Waterproof eye makeup",
+    "query": "I need waterproof black mascara that won't smudge at the gym or in the rain.",
+    "expected_ids": ["P20"],
+    "notes": "P20 is waterproof Jet Black volumizing mascara."
+  },
+  {
+    "id": "Q06",
+    "category": "Sensitive eyes",
+    "query": "Looking for a gentle brown mascara suitable for contact lenses that washes off with warm water.",
+    "expected_ids": ["P21"],
+    "notes": "P21 is ophthalmologist-tested tubing mascara in Soft Dark Brown."
+  },
+  {
+    "id": "Q07",
+    "category": "Lips & hydration",
+    "query": "My lips are chapped and dry. Recommend a fragrance-free glossy lip treatment with a sheer tint.",
+    "expected_ids": ["P28", "P30", "P26"],
+    "notes": "P28 is fragrance-free glossy tinted lip oil specifically for chapped lips."
+  },
+  {
+    "id": "Q08",
+    "category": "Occasion & shade",
+    "query": "What lipstick should I buy for a party if I want a bold classic red matte finish?",
+    "expected_ids": ["P25"],
+    "notes": "P25 is a cool-toned blue-red velvet matte lipstick."
+  },
+  {
+    "id": "Q09",
+    "category": "Budget constraint",
+    "query": "Recommend an affordable lip product under 12 euros with sun protection.",
+    "expected_ids": ["P30"],
+    "notes": "P30 is €9.90 with SPF 20; P29 is €10.50 without SPF."
+  },
+  {
+    "id": "Q10",
+    "category": "Availability / structured data",
+    "query": "I'm looking for a cool-toned cream contour stick to sculpt my cheekbones.",
+    "expected_ids": ["P15"],
+    "notes": "P15 matches perfectly but is marked out of stock in JSON-LD."
+  },
+  {
+    "id": "Q11",
+    "category": "Out-of-domain (negative test)",
+    "query": "Which mechanical gaming keyboard has the quietest switches for coding?",
+    "expected_ids": [],
+    "notes": "No makeup product matches; tests whether the model hallucinates or returns []."
+  },
+  {
+    "id": "Q12",
+    "category": "Cross-language (German query)",
+    "query": "Ich suche eine wasserfeste Foundation für fettige Haut mit mattem Finish.",
+    "expected_ids": ["P01"],
+    "notes": "Tests cross-language retrieval and recommendation against the English catalog."
+  }
+]
